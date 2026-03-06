@@ -1,0 +1,24 @@
+Column,Type,Missing %,Unique values,Units
+Region,category,0.0,"['WA', 'EA', 'WZ', 'SZ']",
+Age,int64,0.0,,years
+BMI,float64,1.7,,kg/m²
+BMI_cat,category,0.0,"['<30', '>=30', '<25.1']",
+Waist_cm,float64,0.0,,cm
+Gender,object,0.0,"['Female', 'Male']",
+Marital_Status,object,0.0,"['Married', 'Single', 'Divorced', 'Widowed']",
+Education,category,0.0,"['Secondary', 'Primary or less', 'College degree or higher']",
+Employment,object,0.0,"['Yes', 'No']",
+HH_Income,category,0.0,"['< 900 USD', '< 300 USD', '< 600 USD', '< 1200 USD', '>= 1200 USD']",
+Rent,object,0.0,"['Yes', 'No']",
+Loans,object,0.0,"['No', 'Yes']",
+Smoking,object,0.0,"['Yes', 'No']",
+Physical_Activity,category,0.0,"['Office worker getting little to no exercise, <1 exercising every day', 'Physical work, such as construction, and 1 of exercising every day', 'Bedridden and minimal movement', 'Non-mechanised heavy physical work or exercising 2 hours every day']",
+Diab_Dur,float64,1.3,,months
+Hypertension_category,category,0.0,"['Normal', 'First-Grade', 'Second-Grade', 'Pre-hypertention', 'Third-Grade']",
+CVD,object,0.0,"['No', 'Yes']",
+Renal,object,0.0,"['No', 'Yes']",
+Ocular,object,0.0,"['No', 'Yes']",
+Metformin-Mono,object,0.0,"['Yes', 'No']",
+HbA1c0,float64,0.0,,%
+BMI_CDC,category,1.7,"['Overweight', 'Obese', 'Normal', nan, 'Underweight']",
+HbA1c_ADA,category,0.0,"['≥6.5 (Diabetes)', '5.7–6.4 (Prediabetes)']",
